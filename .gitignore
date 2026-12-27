@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/analytics.db
+data/confidence_model.pkl
+.pytest_cache/

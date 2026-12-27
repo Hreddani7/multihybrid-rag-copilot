@@ -1,0 +1,7 @@
+# UI + charts + cross-encoder reranker + tests
+streamlit
+matplotlib
+pillow
+pytest
+httpx
+sentence-transformers

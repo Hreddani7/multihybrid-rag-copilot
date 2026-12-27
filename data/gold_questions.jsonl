@@ -1,0 +1,80 @@
+{"question": "Why did Lending revenue come under pressure in Q3 2025?", "route": "DOC", "relevant_docs": ["q3_2025_review.md"]}
+{"question": "What approval is required for a loan above 500000 MAD?", "route": "DOC", "relevant_docs": ["credit_risk_policy.md"]}
+{"question": "What debt-service coverage ratio is required for mid-size loans?", "route": "DOC", "relevant_docs": ["credit_risk_policy.md"]}
+{"question": "When are accounts transferred to recovery in the delinquency process?", "route": "DOC", "relevant_docs": ["credit_risk_policy.md"]}
+{"question": "What is the maximum share of the lending book for a single region?", "route": "DOC", "relevant_docs": ["credit_risk_policy.md"]}
+{"question": "What drives Payments growth according to the strategy?", "route": "DOC", "relevant_docs": ["payments_strategy.md"]}
+{"question": "What is the average merchant service charge for Payments?", "route": "DOC", "relevant_docs": ["payments_strategy.md"]}
+{"question": "What are the main risks in the Payments business?", "route": "DOC", "relevant_docs": ["payments_strategy.md"]}
+{"question": "How did premium card issuance affect Cards revenue?", "route": "DOC", "relevant_docs": ["cards_portfolio.md"]}
+{"question": "What fraud controls apply to Online card transactions above 2000 MAD?", "route": "DOC", "relevant_docs": ["cards_portfolio.md"]}
+{"question": "Why did Treasury lengthen wholesale funding maturity?", "route": "DOC", "relevant_docs": ["treasury_note.md"]}
+{"question": "What was the liquidity coverage ratio level in 2025?", "route": "DOC", "relevant_docs": ["treasury_note.md"]}
+{"question": "What happens to economic value of equity if rates rise 100 basis points?", "route": "DOC", "relevant_docs": ["treasury_note.md"]}
+{"question": "Which insurance products are distributed through branches?", "route": "DOC", "relevant_docs": ["insurance_note.md"]}
+{"question": "Why did business interruption claims rise in Agadir?", "route": "DOC", "relevant_docs": ["insurance_note.md"]}
+{"question": "Where is the Partner channel strongest and why?", "route": "DOC", "relevant_docs": ["digital_channels.md"]}
+{"question": "How fast is mobile onboarding for standard accounts?", "route": "DOC", "relevant_docs": ["digital_channels.md"]}
+{"question": "When is enhanced due diligence mandatory for AML?", "route": "DOC", "relevant_docs": ["aml_compliance.md"]}
+{"question": "How quickly are transaction monitoring alerts reviewed?", "route": "DOC", "relevant_docs": ["aml_compliance.md"]}
+{"question": "What was the CET1 ratio at the end of 2025?", "route": "DOC", "relevant_docs": ["capital_adequacy.md"]}
+{"question": "What dividend payout does the board target?", "route": "DOC", "relevant_docs": ["capital_adequacy.md"]}
+{"question": "Which segment is the core Lending segment?", "route": "DOC", "relevant_docs": ["customer_segments.md"]}
+{"question": "What validation do AI models need before production?", "route": "DOC", "relevant_docs": ["data_governance.md"]}
+{"question": "When are revenue reconciliation breaks escalated to Finance?", "route": "DOC", "relevant_docs": ["data_governance.md"]}
+{"question": "What led revenue growth in 2024?", "route": "DOC", "relevant_docs": ["2024_annual_summary.md"]}
+{"question": "What does the 2025-2027 strategy prioritise?", "route": "DOC", "relevant_docs": ["2024_annual_summary.md"]}
+{"question": "Which regions grew through Partner channel acquisition in Q3 2025?", "route": "DOC", "relevant_docs": ["q3_2025_review.md"]}
+{"question": "What must be disclosed before an insurance sale is signed?", "route": "DOC", "relevant_docs": ["insurance_note.md"]}
+{"question": "How must automated refusal decisions be explained to customers?", "route": "DOC", "relevant_docs": ["data_governance.md"]}
+{"question": "What is the internal CET1 target?", "route": "DOC", "relevant_docs": ["capital_adequacy.md"]}
+{"question": "What was total revenue in Casablanca in 2025?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE region='Casablanca' AND year=2025"}
+{"question": "What was total revenue in Rabat in 2025?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE region='Rabat' AND year=2025"}
+{"question": "What was total revenue in Agadir in 2025?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE region='Agadir' AND year=2025"}
+{"question": "What was total revenue in Tangier in 2025?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE region='Tangier' AND year=2025"}
+{"question": "What was total revenue in Marrakech in 2025?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE region='Marrakech' AND year=2025"}
+{"question": "How much revenue did Payments generate in 2024?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Payments' AND year=2024"}
+{"question": "How much revenue did Lending generate in 2024?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND year=2024"}
+{"question": "How much revenue did Cards generate in 2024?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Cards' AND year=2024"}
+{"question": "How much revenue did Treasury generate in 2024?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Treasury' AND year=2024"}
+{"question": "How much revenue did Insurance generate in 2024?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Insurance' AND year=2024"}
+{"question": "Total revenue by region in 2025", "route": "SQL", "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY region ORDER BY total_revenue DESC"}
+{"question": "Revenue by product in 2025", "route": "SQL", "gold_sql": "SELECT product, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY product ORDER BY total_revenue DESC"}
+{"question": "Revenue by channel in 2024", "route": "SQL", "gold_sql": "SELECT channel, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2024 GROUP BY channel ORDER BY total_revenue DESC"}
+{"question": "Which region had the highest revenue in 2025?", "route": "SQL", "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY region ORDER BY total_revenue DESC LIMIT 1"}
+{"question": "Top 3 products by revenue in 2025", "route": "SQL", "gold_sql": "SELECT product, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY product ORDER BY total_revenue DESC LIMIT 3"}
+{"question": "Average revenue per sale for Lending in 2025", "route": "SQL", "gold_sql": "SELECT AVG(revenue_mad) AS average_revenue FROM sales WHERE product='Lending' AND year=2025"}
+{"question": "How many sales were recorded in Casablanca in 2025?", "route": "SQL", "gold_sql": "SELECT COUNT(*) AS sale_count FROM sales WHERE region='Casablanca' AND year=2025"}
+{"question": "Total units sold by product in 2025", "route": "SQL", "gold_sql": "SELECT product, SUM(units) AS total_units FROM sales WHERE year=2025 GROUP BY product ORDER BY total_units DESC"}
+{"question": "Revenue by quarter in 2025", "route": "SQL", "gold_sql": "SELECT quarter, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY quarter ORDER BY quarter"}
+{"question": "Revenue by year", "route": "SQL", "gold_sql": "SELECT year, SUM(revenue_mad) AS total_revenue FROM sales GROUP BY year ORDER BY year"}
+{"question": "What was total profit in 2025?", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad-cost_mad) AS total_profit FROM sales WHERE year=2025"}
+{"question": "Profit by region in 2025", "route": "SQL", "gold_sql": "SELECT region, SUM(revenue_mad-cost_mad) AS total_profit FROM sales WHERE year=2025 GROUP BY region ORDER BY total_profit DESC"}
+{"question": "Payments revenue in Agadir in 2025", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Payments' AND region='Agadir' AND year=2025"}
+{"question": "Lending revenue in Casablanca in Q3 2025", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND region='Casablanca' AND quarter=3 AND year=2025"}
+{"question": "Online channel revenue in 2025", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE channel='Online' AND year=2025"}
+{"question": "Cards revenue by region in 2024", "route": "SQL", "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Cards' AND year=2024 GROUP BY region ORDER BY total_revenue DESC"}
+{"question": "Total revenue in Q1 2024", "route": "SQL", "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE quarter=1 AND year=2024"}
+{"question": "Average units per sale by channel in 2025", "route": "SQL", "gold_sql": "SELECT channel, AVG(units) AS average_units FROM sales WHERE year=2025 GROUP BY channel ORDER BY average_units DESC"}
+{"question": "Which product generated the most profit in 2025?", "route": "SQL", "gold_sql": "SELECT product, SUM(revenue_mad-cost_mad) AS total_profit FROM sales WHERE year=2025 GROUP BY product ORDER BY total_profit DESC LIMIT 1"}
+{"question": "Revenue by month in 2025", "route": "SQL", "gold_sql": "SELECT month, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY month ORDER BY month"}
+{"question": "Why did Lending weaken in Q3 2025, and how much revenue did Lending make in Casablanca in Q3 2025?", "route": "HYBRID", "relevant_docs": ["q3_2025_review.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND region='Casablanca' AND quarter=3 AND year=2025"}
+{"question": "What drives Payments growth, and what was Payments revenue by region in 2025?", "route": "HYBRID", "relevant_docs": ["payments_strategy.md"], "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Payments' AND year=2025 GROUP BY region ORDER BY total_revenue DESC"}
+{"question": "Explain the credit approval thresholds and show total Lending revenue in 2025", "route": "HYBRID", "relevant_docs": ["credit_risk_policy.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND year=2025"}
+{"question": "Why is the Partner channel strong in Agadir, and how much revenue came from the Partner channel in 2025?", "route": "HYBRID", "relevant_docs": ["digital_channels.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE channel='Partner' AND year=2025"}
+{"question": "What fraud controls protect Cards, and what was Cards revenue in 2025?", "route": "HYBRID", "relevant_docs": ["cards_portfolio.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Cards' AND year=2025"}
+{"question": "How strong is capital adequacy, and what was total profit in 2025?", "route": "HYBRID", "relevant_docs": ["capital_adequacy.md"], "gold_sql": "SELECT SUM(revenue_mad-cost_mad) AS total_profit FROM sales WHERE year=2025"}
+{"question": "Why did funding costs rise, and what was Treasury revenue by year?", "route": "HYBRID", "relevant_docs": ["treasury_note.md"], "gold_sql": "SELECT year, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Treasury' GROUP BY year ORDER BY year"}
+{"question": "Which segment drives Lending, and what is Lending revenue by region in 2025?", "route": "HYBRID", "relevant_docs": ["customer_segments.md"], "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND year=2025 GROUP BY region ORDER BY total_revenue DESC"}
+{"question": "What AML checks apply to large cash deposits, and how many sales were recorded in 2025?", "route": "HYBRID", "relevant_docs": ["aml_compliance.md"], "gold_sql": "SELECT COUNT(*) AS sale_count FROM sales WHERE year=2025"}
+{"question": "How does AI model validation work, and what was revenue by product in 2025?", "route": "HYBRID", "relevant_docs": ["data_governance.md"], "gold_sql": "SELECT product, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY product ORDER BY total_revenue DESC"}
+{"question": "According to our documents, why did Lending weaken in Q3 2025, and how much revenue did Lending make in Casablanca in Q3 2025?", "route": "HYBRID", "relevant_docs": ["q3_2025_review.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND region='Casablanca' AND quarter=3 AND year=2025", "paraphrase": true}
+{"question": "According to our documents, what drives Payments growth, and what was Payments revenue by region in 2025?", "route": "HYBRID", "relevant_docs": ["payments_strategy.md"], "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Payments' AND year=2025 GROUP BY region ORDER BY total_revenue DESC", "paraphrase": true}
+{"question": "According to our documents, explain the credit approval thresholds and show total Lending revenue in 2025", "route": "HYBRID", "relevant_docs": ["credit_risk_policy.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND year=2025", "paraphrase": true}
+{"question": "According to our documents, why is the Partner channel strong in Agadir, and how much revenue came from the Partner channel in 2025?", "route": "HYBRID", "relevant_docs": ["digital_channels.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE channel='Partner' AND year=2025", "paraphrase": true}
+{"question": "According to our documents, what fraud controls protect Cards, and what was Cards revenue in 2025?", "route": "HYBRID", "relevant_docs": ["cards_portfolio.md"], "gold_sql": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Cards' AND year=2025", "paraphrase": true}
+{"question": "According to our documents, how strong is capital adequacy, and what was total profit in 2025?", "route": "HYBRID", "relevant_docs": ["capital_adequacy.md"], "gold_sql": "SELECT SUM(revenue_mad-cost_mad) AS total_profit FROM sales WHERE year=2025", "paraphrase": true}
+{"question": "According to our documents, why did funding costs rise, and what was Treasury revenue by year?", "route": "HYBRID", "relevant_docs": ["treasury_note.md"], "gold_sql": "SELECT year, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Treasury' GROUP BY year ORDER BY year", "paraphrase": true}
+{"question": "According to our documents, which segment drives Lending, and what is Lending revenue by region in 2025?", "route": "HYBRID", "relevant_docs": ["customer_segments.md"], "gold_sql": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND year=2025 GROUP BY region ORDER BY total_revenue DESC", "paraphrase": true}
+{"question": "According to our documents, what AML checks apply to large cash deposits, and how many sales were recorded in 2025?", "route": "HYBRID", "relevant_docs": ["aml_compliance.md"], "gold_sql": "SELECT COUNT(*) AS sale_count FROM sales WHERE year=2025", "paraphrase": true}
+{"question": "According to our documents, how does AI model validation work, and what was revenue by product in 2025?", "route": "HYBRID", "relevant_docs": ["data_governance.md"], "gold_sql": "SELECT product, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY product ORDER BY total_revenue DESC", "paraphrase": true}

@@ -1,0 +1,420 @@
+{
+  "embedder": "tfidf-svd",
+  "chunks": 36,
+  "gold_n": 80,
+  "tuning_grid": [
+    {
+      "rrf_k": 10,
+      "dense_w": 1,
+      "bm25_w": 0.5,
+      "recall@5": 1.0,
+      "mrr": 0.94,
+      "ndcg@5": 0.93,
+      "n": 50,
+      "score": 1.94
+    },
+    {
+      "rrf_k": 10,
+      "dense_w": 2,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.93,
+      "ndcg@5": 0.922,
+      "n": 50,
+      "score": 1.93
+    },
+    {
+      "rrf_k": 30,
+      "dense_w": 2,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.92,
+      "ndcg@5": 0.923,
+      "n": 50,
+      "score": 1.92
+    },
+    {
+      "rrf_k": 60,
+      "dense_w": 2,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.92,
+      "ndcg@5": 0.93,
+      "n": 50,
+      "score": 1.92
+    },
+    {
+      "rrf_k": 60,
+      "dense_w": 1,
+      "bm25_w": 0.5,
+      "recall@5": 1.0,
+      "mrr": 0.92,
+      "ndcg@5": 0.93,
+      "n": 50,
+      "score": 1.92
+    },
+    {
+      "rrf_k": 100,
+      "dense_w": 2,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.92,
+      "ndcg@5": 0.93,
+      "n": 50,
+      "score": 1.92
+    },
+    {
+      "rrf_k": 100,
+      "dense_w": 1,
+      "bm25_w": 0.5,
+      "recall@5": 1.0,
+      "mrr": 0.92,
+      "ndcg@5": 0.933,
+      "n": 50,
+      "score": 1.92
+    },
+    {
+      "rrf_k": 10,
+      "dense_w": 1,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.916,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 60,
+      "dense_w": 1,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.923,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 60,
+      "dense_w": 1,
+      "bm25_w": 2,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.923,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 60,
+      "dense_w": 0.5,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.923,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 100,
+      "dense_w": 1,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.927,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 100,
+      "dense_w": 1,
+      "bm25_w": 2,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.923,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 100,
+      "dense_w": 0.5,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.91,
+      "ndcg@5": 0.926,
+      "n": 50,
+      "score": 1.91
+    },
+    {
+      "rrf_k": 30,
+      "dense_w": 1,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.9,
+      "ndcg@5": 0.912,
+      "n": 50,
+      "score": 1.9
+    },
+    {
+      "rrf_k": 30,
+      "dense_w": 1,
+      "bm25_w": 0.5,
+      "recall@5": 1.0,
+      "mrr": 0.9,
+      "ndcg@5": 0.914,
+      "n": 50,
+      "score": 1.9
+    },
+    {
+      "rrf_k": 10,
+      "dense_w": 1,
+      "bm25_w": 2,
+      "recall@5": 1.0,
+      "mrr": 0.883,
+      "ndcg@5": 0.892,
+      "n": 50,
+      "score": 1.883
+    },
+    {
+      "rrf_k": 10,
+      "dense_w": 0.5,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.883,
+      "ndcg@5": 0.892,
+      "n": 50,
+      "score": 1.883
+    },
+    {
+      "rrf_k": 30,
+      "dense_w": 1,
+      "bm25_w": 2,
+      "recall@5": 1.0,
+      "mrr": 0.883,
+      "ndcg@5": 0.893,
+      "n": 50,
+      "score": 1.883
+    },
+    {
+      "rrf_k": 30,
+      "dense_w": 0.5,
+      "bm25_w": 1,
+      "recall@5": 1.0,
+      "mrr": 0.867,
+      "ndcg@5": 0.89,
+      "n": 50,
+      "score": 1.867
+    }
+  ],
+  "best_params": {
+    "rrf_k": 10,
+    "dense_w": 1,
+    "bm25_w": 0.5,
+    "recall@5": 1.0,
+    "mrr": 0.94,
+    "ndcg@5": 0.93,
+    "n": 50,
+    "score": 1.94
+  },
+  "retrieval": {
+    "bm25": {
+      "recall@5": 1.0,
+      "mrr": 0.883,
+      "ndcg@5": 0.893,
+      "n": 50
+    },
+    "dense": {
+      "recall@5": 1.0,
+      "mrr": 0.927,
+      "ndcg@5": 0.915,
+      "n": 50
+    },
+    "hybrid": {
+      "recall@5": 1.0,
+      "mrr": 0.927,
+      "ndcg@5": 0.921,
+      "n": 50
+    },
+    "hybrid_rerank": {
+      "recall@5": 1.0,
+      "mrr": 0.94,
+      "ndcg@5": 0.93,
+      "n": 50
+    }
+  },
+  "retrieval_failures_top1": [
+    {
+      "question": "What drives Payments growth according to the strategy?",
+      "expected": [
+        "payments_strategy.md"
+      ],
+      "top1": "2024_annual_summary.md",
+      "top5": [
+        "2024_annual_summary.md",
+        "payments_strategy.md",
+        "data_governance.md",
+        "2024_annual_summary.md",
+        "payments_strategy.md"
+      ]
+    },
+    {
+      "question": "Which insurance products are distributed through branches?",
+      "expected": [
+        "insurance_note.md"
+      ],
+      "top1": "digital_channels.md",
+      "top5": [
+        "digital_channels.md",
+        "insurance_note.md",
+        "insurance_note.md",
+        "digital_channels.md",
+        "cards_portfolio.md"
+      ]
+    },
+    {
+      "question": "What drives Payments growth, and what was Payments revenue by region in 2025?",
+      "expected": [
+        "payments_strategy.md"
+      ],
+      "top1": "2024_annual_summary.md",
+      "top5": [
+        "2024_annual_summary.md",
+        "payments_strategy.md",
+        "2024_annual_summary.md",
+        "q3_2025_review.md",
+        "data_governance.md"
+      ]
+    },
+    {
+      "question": "Which segment drives Lending, and what is Lending revenue by region in 2025?",
+      "expected": [
+        "customer_segments.md"
+      ],
+      "top1": "q3_2025_review.md",
+      "top5": [
+        "q3_2025_review.md",
+        "customer_segments.md",
+        "credit_risk_policy.md",
+        "2024_annual_summary.md",
+        "data_governance.md"
+      ]
+    },
+    {
+      "question": "According to our documents, what drives Payments growth, and what was Payments revenue by region in 2025?",
+      "expected": [
+        "payments_strategy.md"
+      ],
+      "top1": "2024_annual_summary.md",
+      "top5": [
+        "2024_annual_summary.md",
+        "payments_strategy.md",
+        "2024_annual_summary.md",
+        "q3_2025_review.md",
+        "data_governance.md"
+      ]
+    },
+    {
+      "question": "According to our documents, which segment drives Lending, and what is Lending revenue by region in 2025?",
+      "expected": [
+        "customer_segments.md"
+      ],
+      "top1": "q3_2025_review.md",
+      "top5": [
+        "q3_2025_review.md",
+        "customer_segments.md",
+        "credit_risk_policy.md",
+        "data_governance.md",
+        "2024_annual_summary.md"
+      ]
+    }
+  ],
+  "router": {
+    "accuracy": 0.988,
+    "correct": 79,
+    "n": 80,
+    "confusion": {
+      "DOC->DOC": 29,
+      "DOC->HYBRID": 1,
+      "SQL->SQL": 30,
+      "HYBRID->HYBRID": 20
+    }
+  },
+  "sql": {
+    "execution_accuracy": 1.0,
+    "correct": 50,
+    "n": 50
+  },
+  "sql_failures": [],
+  "agent": {
+    "hybrid_success": "16/20",
+    "latency_ms_p50": 13.1,
+    "latency_ms_p95": 79.7
+  },
+  "confidence": {
+    "engine": "xgboost",
+    "holdout_accuracy": 0.926,
+    "positive_rate": 0.912,
+    "n": 80
+  },
+  "sql_adversarial_probes": {
+    "correct": 6,
+    "n": 10,
+    "detail": [
+      {
+        "question": "What was revenue growth from 2024 to 2025 in percent?",
+        "generated": "SELECT 100.0*(SUM(CASE WHEN year=2025 THEN revenue_mad END)-SUM(CASE WHEN year=2024 THEN revenue_mad END))/SUM(CASE WHEN year=2024 THEN revenue_mad END) AS growth_pct FROM sales",
+        "correct": true
+      },
+      {
+        "question": "What share of 2025 revenue came from Casablanca?",
+        "generated": "SELECT 100.0*SUM(CASE WHEN region='Casablanca' THEN revenue_mad END)/SUM(revenue_mad) AS share_pct FROM sales WHERE year=2025",
+        "correct": true
+      },
+      {
+        "question": "Revenue weighted by product risk weight in 2025",
+        "generated": "SELECT SUM(s.revenue_mad*p.risk_weight) AS weighted_revenue FROM sales s JOIN products p ON s.product=p.product WHERE s.year=2025",
+        "correct": true
+      },
+      {
+        "question": "Total revenue excluding Insurance in 2025",
+        "generated": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product<>'Insurance' AND year=2025",
+        "correct": true
+      },
+      {
+        "question": "Monthly Lending revenue trend in Casablanca during 2025",
+        "generated": "SELECT month, SUM(revenue_mad) AS total_revenue FROM sales WHERE region='Casablanca' AND product='Lending' AND year=2025 GROUP BY month ORDER BY month",
+        "correct": true
+      },
+      {
+        "question": "Which channel has the best profit margin in 2025?",
+        "generated": "SELECT channel, SUM(revenue_mad-cost_mad)/SUM(revenue_mad) AS margin FROM sales WHERE year=2025 GROUP BY channel ORDER BY margin DESC LIMIT 1",
+        "correct": true
+      },
+      {
+        "question": "Cumulative revenue by month in 2025",
+        "generated": "SELECT month, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY month ORDER BY month",
+        "correct": false
+      },
+      {
+        "question": "Which region had the second highest revenue in 2025?",
+        "generated": "SELECT region, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY region ORDER BY total_revenue DESC LIMIT 1",
+        "correct": false
+      },
+      {
+        "question": "Revenue per unit by product in 2025",
+        "generated": "SELECT product, SUM(revenue_mad) AS total_revenue FROM sales WHERE year=2025 GROUP BY product ORDER BY total_revenue DESC",
+        "correct": false
+      },
+      {
+        "question": "Compare Lending revenue in Q3 2025 versus Q2 2025",
+        "generated": "SELECT SUM(revenue_mad) AS total_revenue FROM sales WHERE product='Lending' AND year=2025 AND quarter=2 AND quarter=3",
+        "correct": false
+      }
+    ]
+  },
+  "abstention": {
+    "What is the capital of Japan?": true,
+    "How do I bake bread at home?": true,
+    "Who won the football match yesterday?": true,
+    "Explain quantum entanglement simply": true,
+    "What is the weather in Paris tomorrow?": true
+  }
+}

@@ -1,0 +1,10 @@
+numpy
+fastapi
+uvicorn
+pydantic
+sqlglot
+langgraph
+duckdb
+PyMuPDF
+scikit-learn
+xgboost-cpu
