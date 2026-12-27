@@ -1,7 +1,21 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
 .venv/
+venv/
+
+# Secrets / local config
 .env
+
+# Generated data and models (rebuilt by python -m app.data_gen / eval)
 data/analytics.db
 data/confidence_model.pkl
-.pytest_cache/
+data/embeddings_cache.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
